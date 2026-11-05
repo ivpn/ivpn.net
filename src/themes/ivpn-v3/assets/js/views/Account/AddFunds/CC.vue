@@ -115,6 +115,7 @@ import ProgressSpinner from "@/components/ProgressSpinner.vue";
 import '@/utils/altcha';
 import { mapState } from "vuex";
 import matomo from "@/api/matomo.js";
+import { altchaChallengeUrl } from "@/api/altcha.js";
 import { useI18n } from "vue-i18n";
 
 export default {
@@ -193,7 +194,7 @@ export default {
             return !this.requiresAltchaGate && !this.braintree && this.error?.status === 70001;
         },
         altchaChallengeUrl() {
-            return (import.meta.env.VITE_APP_WEBAPI_URL || '') + '/web/accounts/altcha/challenge?purpose=payment&v=' + this.instanceId + this.altchaAttemptKey;
+            return altchaChallengeUrl(this.instanceId + this.altchaAttemptKey);
         },
     },
     watch: {

@@ -78,6 +78,8 @@ input[type="checkbox"]:focus {
 // Required for the altcha widget's light-dark() CSS function to resolve.
 // The site switches dark/light mode via @media queries and never sets
 // color-scheme on :root, which would otherwise leave light-dark() unresolved.
+// A theme forced via the site's switcher (body.light-theme / body.dark-theme)
+// must override the OS preference, hence the explicit rules below.
 altcha-widget {
     color-scheme: light dark;
 
@@ -90,5 +92,42 @@ altcha-widget {
         background-image: none;
         background-position: initial;
         background-repeat: initial;
+    }
+}
+
+// With codeChallengeDisplay="overlay" the widget moves its popup (and backdrop)
+// to document.body, outside <altcha-widget data-altcha-theme="business">, so
+// neither the theme variables nor the color-scheme above reach it.
+// Keep these values in sync with altcha/themes/business.css.
+body > .altcha-popover,
+body > .altcha-popover-backdrop {
+    color-scheme: light dark;
+    --altcha-border-radius: 6px;
+    --altcha-border-width: 0;
+    --altcha-checkbox-border-width: 1.5px;
+    --altcha-color-base: light-dark(oklch(95.099% 0.00637 255.746), oklch(32.438% 0.02298 264.201));
+    --altcha-color-base-content: light-dark(
+        oklch(32.438% 0.02298 264.201),
+        oklch(95.099% 0.00637 255.746)
+    );
+    --altcha-input-background-color: light-dark(
+        oklch(100% 0.00011 271.152),
+        oklch(25.197% 0.00003 271.152)
+    );
+}
+
+body.light-theme {
+    altcha-widget,
+    > .altcha-popover,
+    > .altcha-popover-backdrop {
+        color-scheme: light;
+    }
+}
+
+body.dark-theme {
+    altcha-widget,
+    > .altcha-popover,
+    > .altcha-popover-backdrop {
+        color-scheme: dark;
     }
 }
