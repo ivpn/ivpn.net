@@ -146,10 +146,6 @@ export default {
         )
     },
 
-    async getAltchaChallenge() {
-        return await this.Get('/web/accounts/altcha/challenge')
-    },
-
     //
     // WireGuard
     //

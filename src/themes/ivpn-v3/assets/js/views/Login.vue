@@ -80,6 +80,7 @@
 
 <script>
 import Api from "@/api/api";
+import { altchaChallengeUrl } from "@/api/altcha.js";
 import 'altcha';
 import Tabs from "@/components/Tabs.vue";
 import Tab from "@/components/Tab.vue";
@@ -144,7 +145,7 @@ export default {
             return false;
         },
         altchaChallengeUrl() {
-            return (import.meta.env.VITE_APP_WEBAPI_URL || '') + '/web/accounts/altcha/challenge?v=' + this.instanceId + this.loginAttemptKey;
+            return altchaChallengeUrl(this.instanceId + this.loginAttemptKey);
         },
         isRateLimited() {
             return this.error && this.error.status === 429;

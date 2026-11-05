@@ -1,8 +1,8 @@
 FROM node:22-slim AS builder
 
 ARG ENV=production
-ARG BASE_URL=https://www.ivpn.net
-ARG API_URL=https://api.ivpn.net
+ARG BASE_URL=http://localhost:8001
+ARG API_URL=http://localhost:8001
 ARG PAYPAL_CLIENT_ID=Ae94bviH2d45LcrM1nnnUcIDuJNb2NZgR_-3GKoJS1krkkNiInSl9V-SHMLvpPd1V8P9-yDRNoWBWK44
 
 WORKDIR /opt/build
@@ -23,7 +23,10 @@ RUN cd ./src/themes/ivpn-v3/ && npm install
 
 # Copy source and build assets
 COPY ./src ./src
-RUN echo "VITE_APP_WEBAPI_URL=${BASE_URL}\nVITE_APP_API_URL=${API_URL}\nVITE_APP_PAYPAL_CLIENT_ID=${PAYPAL_CLIENT_ID}\n" > ./src/themes/ivpn-v3/.env.${ENV} \
+RUN ENV_FILE=./src/themes/ivpn-v3/.env.${ENV} \
+    && KEEP=$(grep -E '^VITE_APP_ALTCHA_' "$ENV_FILE" || true) \
+    && echo "VITE_APP_WEBAPI_URL=${BASE_URL}\nVITE_APP_API_URL=${API_URL}\nVITE_APP_PAYPAL_CLIENT_ID=${PAYPAL_CLIENT_ID}\n" > "$ENV_FILE" \
+    && echo "$KEEP" >> "$ENV_FILE" \
     && echo "Environment: $ENV\nBase URL: ${BASE_URL}\nAPI URL: ${API_URL}\nPayPal Client ID: ${PAYPAL_CLIENT_ID}\n" \
     && cd ./src/themes/ivpn-v3/ && npm run $ENV
 
