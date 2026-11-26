@@ -1,4 +1,4 @@
-FROM node:22-slim AS builder
+FROM node:25-slim@sha256:81db02c4b671288a03915da9534dbd54f96d0e7c24d80ccc54f5b36b2e684370 AS builder
 
 ARG ENV=production
 ARG BASE_URL=http://localhost:8001
@@ -19,7 +19,7 @@ RUN ARCH=$(dpkg --print-architecture) \
 
 # Install dependencies (cached layer for faster rebuilds)
 COPY ./src/themes/ivpn-v3/package.json ./src/themes/ivpn-v3/package-lock.json ./src/themes/ivpn-v3/
-RUN cd ./src/themes/ivpn-v3/ && npm install
+RUN cd ./src/themes/ivpn-v3/ && npm ci
 
 # Copy source and build assets
 COPY ./src ./src
@@ -55,7 +55,7 @@ RUN sed -E \
 # Build Hugo site
 RUN hugo -s ./src -b ${BASE_URL} --environment $ENV -d /opt/build/public
 
-FROM nginx:1.27-alpine
+FROM nginx:1.29-alpine@sha256:5616878291a2eed594aee8db4dade5878cf7edcb475e59193904b198d9b830de
 
 COPY ./nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /opt/build/public /var/www/static

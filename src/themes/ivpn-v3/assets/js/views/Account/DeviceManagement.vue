@@ -37,7 +37,7 @@
                     <div>
                         <device
                             v-for="(device, index) in sessions"
-                            :key="index"
+                            :key="device.id"
                             v-on:deleteDevice="confirmDelete"
                             :name="device.device_name"
                             :id="device.id"

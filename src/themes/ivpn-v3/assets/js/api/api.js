@@ -536,7 +536,7 @@ export default {
     },
 
     async deleteSession(payload) {
-        return await this.Post('/web/session/delete', { session_id: payload.id})
+        return await this.Post('/web/session/delete', { session_id: payload.id })
     },
 
     async deleteSessions(payload) {
