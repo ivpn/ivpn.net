@@ -1,0 +1,53 @@
+name: Trivy
+
+on:
+  pull_request:
+    branches: [ "main" ]
+  push:
+    branches: [ "main" ]
+  schedule:
+    - cron: '23 4 * * 1' # weekly, picks up newly published CVEs
+
+permissions: {}
+
+jobs:
+  image:
+    name: Docker image scan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+    - name: Build the Docker image
+      run: docker build -t ivpn-web:scan --build-arg ENV=staging .
+    # Results are printed to the job log (no SARIF upload: code scanning
+    # needs GitHub Advanced Security on private repositories).
+    - name: Scan image for vulnerabilities
+      uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+      with:
+        image-ref: ivpn-web:scan
+        scanners: vuln,secret
+        severity: CRITICAL,HIGH
+        ignore-unfixed: true
+        exit-code: '1'
+        format: table
+
+  config:
+    name: Dockerfile misconfiguration scan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+    - name: Scan Dockerfile for misconfigurations
+      uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+      with:
+        scan-type: config
+        scan-ref: .
+        severity: CRITICAL,HIGH
+        exit-code: '1'
+        format: table
