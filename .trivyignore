@@ -1,0 +1,2 @@
+# Container runs nginx as root so it can bind port 80 (kept intentionally)
+DS-0002
