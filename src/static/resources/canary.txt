@@ -11,37 +11,37 @@ Special note should be taken if these messages ever cease being updated, or are 
 The current message is here:
 
 -----BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA512
+Hash: SHA256
 
-As of 2026-11-03 no warrants have ever been served to IVPN or IVPN employees. No searches or seizures of any kind have ever been performed on IVPN assets. IVPN has no direct or indirect knowledge of any backdoors, or potential backdoors in our servers or network and IVPN has not received any requests to implement a backdoor. IVPN has never disclosed any user communications to any third party.
+As of 2026-12-01 no warrants have ever been served to IVPN or IVPN employees. No searches or seizures of any kind have ever been performed on IVPN assets. IVPN has no direct or indirect knowledge of any backdoors, or potential backdoors in our servers or network and IVPN has not received any requests to implement a backdoor. IVPN has never disclosed any user communications to any third party.
 
 Source: mempool.space (https://mempool.space/blocks)
 
-height: 974378
-hash: 000000000000000000013e093bd4d46e4976431cde8b77d985184f1650992051
+height: 978344
+hash: 00000000000000000001a4114197a0fcfe51092ed511facc612f772e2f6e61a6
 
 
 Source: FT (https://www.ft.com/news-feed)
 
-German car parts giant Schaeffler axes 3,500 jobs
-Automotive supplier to close four sites in Germany as crisis engulfing country’s flagship industry deepens
+UN finds evidence of Israeli war crimes in Lebanon
+Israel dismisses results of inquiry that finds lethal drone strikes deliberately targeted Red Cross paramedics and ambulances
 
-Burnham takes immigration politics beyond fear of Farage
-Widely expected compromise on immigration crackdown signals shift towards a regime focused on labour market gaps and economic opportunity
+Modi wins vote to expand India’s parliament as opposition cries foul
+Contentious plan to redraw constituency boundaries sparks fears of gerrymandering
 
-Asian Cup football tournament in Saudi Arabia postponed
-Middle East conflict forces cancellation or delay of several high-profile events in the kingdom this year
+Huang to be grilled by Congress over affair with suspected spy
+Also in today’s newsletter, is America’s fracking boom over?
 
 -----BEGIN PGP SIGNATURE-----
 
-iQEzBAEBCgAdFiEEXxDK46RlUWr/x/EkisFrnrZHumkFAmrprM8ACgkQisFrnrZH
-umkiNAf/X5Warfc4VW9FF9sXon25sWhFHGwbP8uUSc1YdM+Ps7q1oflRNOdzcOXG
-lONVWmLe6ofNAFMRUnuQN7Tmh8qV7HQNhLgu5y/tkVFXeuFE2VZVM8C62zZWyjEc
-mh26v0KAQLOGY5R9EYCD6J7pwOi6g2mMT7T68GvllQRT0T2B6A/Vn1Rq8m7dDN0F
-bvXiN8tyMDHbWfPxdEhf+6LhrVmRzYS6X7SvYTknsuEaEM1tLMmOpD3VkzbJyPqY
-4+97mXcFa18hjAcc8MNAsLNY5NN+CneLM7c58iERwM+qakzReGatIp98BHmTlbgP
-YicWyA4zkkLSTmTj1URaSWZo2L3mfA==
-=3cqw
+iQEzBAEBCAAdFiEEXxDK46RlUWr/x/EkisFrnrZHumkFAmsO3C0ACgkQisFrnrZH
+umlQkQgAr0C/g64nWSiaNM2wYfk+Hl7TGoNuyxY9FGtjG7fOkLGmK3/OINGFX5wL
+j9OgDusAJ95kcCvKu8NEOtvL/DHzcgk+KGWtbvqluxtFja67tBhmbDiPLUw5RSOJ
+unOtuCtHkE6LZ7nFsSKg87r8BA7raEuW0+4etSEQ8JNKVmZaL353mqmgj+ErqQIe
+O1L5XwzMLlwFzBSPHGby747PaioHCa7LnPxdlVpzWcpTWOS3UFtxXULqnodFhwn5
+OgizeEr61XMzRf9DGEKlhxaij4jQQhT4n5j6p/sR2QK+2PkeiN+O4lOfH7X+ml15
+JPe6us4gojQtfv7n2RvClc78V9w0lw==
+=RmLx
 -----END PGP SIGNATURE-----
 
 
