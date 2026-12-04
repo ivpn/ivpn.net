@@ -55,8 +55,7 @@ RUN hugo -s ./src -b ${BASE_URL} --environment $ENV -d /opt/build/public
 
 FROM nginx:1.30-alpine-slim@sha256:e9eaa7298465eab06d618c51556fdcf3fb5061f9ff40bd28ee898fbd7ee7f900
 
-# Pull in Alpine security fixes published after the pinned base image was built
-RUN apk upgrade --no-cache
+RUN apk upgrade --no-cache apk-tools busybox busybox-binsh ssl_client libcrypto3 libssl3 zlib
 
 COPY ./nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /opt/build/public /var/www/static
