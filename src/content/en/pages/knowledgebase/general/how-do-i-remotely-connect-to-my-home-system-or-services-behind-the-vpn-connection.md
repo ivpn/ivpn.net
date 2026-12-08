@@ -18,4 +18,6 @@ One way to solve this is to enable and configure Port Forwarding on the router, 
 
 Another way is to use an open-source software called [Tailscale](https://tailscale.com/) that interconnects your devices into a single, secure peer-to-peer WireGuard mesh network allowing you to access your services and resources from anywhere on the Internet, even those behind IVPN or ISP NAT.
 
-The service is free to individuals and supported on plethora of popular operating systems and devices. To explore this solution we suggest reviewing documentation and setup guides published by Tailscale [here](https://tailscale.com/kb/1017/install/).
+The Tailscale service is free to individuals and supported on plethora of popular operating systems and devices. To explore this solution we suggest reviewing documentation and setup guides published by Tailscale [here](https://tailscale.com/kb/1017/install/).
+
+The Cloudflare Tunnel service offers a similar feature, though makes use of VPN server public IP addresses, which is a form of forwarding we do not support because of the potential for abuse.
