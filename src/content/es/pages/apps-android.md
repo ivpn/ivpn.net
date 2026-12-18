@@ -2,7 +2,7 @@
 title: IVPN para Android - Aplicación VPN de código abierto para Android
 description: La aplicación IVPN para Android te ofrece una protección integral contra filtraciones de privacidad con el firewall IVPN, conexión automática en redes de Wi-Fi inseguras y Multi-hop.
 h1: IVPN para Android
-subtitle: Compatible con Android 7.1+
+subtitle: Compatible con Android 9+
 noticeLabel: "Nota:"
 notice: IVPN para Android no está disponible temporalmente en Google Play. Las instalaciones existentes siguen funcionando. Descarga el .APK o usa Accrescent en su lugar.
 url: /es/apps-android/
@@ -14,7 +14,7 @@ releases: [{
     downloads: [
         {
             cta: .APK file,
-            url: https://www.ivpn.net/releases/android/IVPNv2.13.1site.apk
+            url: https://www.ivpn.net/releases/android/IVPNv2.13.3site.apk
         },
         # {
         #     cta: Google Play,
@@ -34,10 +34,14 @@ releases: [{
     checksum: [
         {
             title: .apk SHA256,
-            value: 670b3c4cc96975de1b1c5572f80919a11bbf6834fdedc6085374dd62288f79a6
+            value: 8fb382f2254e0912b44a814643064c1834ed61fc244525bde528e97e91b3acb2
         },
         {
             title: .apk sign cert SHA256,
+            value: becd2e0ef458f4ad23cd9160e463cb9bf5940814d5eb30e1cb5924deb909d69f
+        },
+        {
+            title: .apk sign cert SHA256 (v2.13.1 and older),
             value: 88a6b40fc97fdc842f231f50eb12de116f5b759e3c5b38aaccaf6a7b393c85bb
         }
     ],
