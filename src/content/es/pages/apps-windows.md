@@ -12,11 +12,11 @@ releases: [{
     downloads: [
         {
             cta: Windows x86_64,
-            url: https://repo.ivpn.net/windows/bin/IVPN-Client-v3.15.15.exe
+            url: https://repo.ivpn.net/windows/bin/IVPN-Client-v3.17.1.exe
         },
         {
             cta: Windows arm64,
-            url: https://repo.ivpn.net/windows/bin/IVPN-Client-v3.15.15-arm64.exe
+            url: https://repo.ivpn.net/windows/bin/IVPN-Client-v3.17.1-arm64.exe
         }
     ],
     github: https://github.com/ivpn/desktop-app,
@@ -24,11 +24,11 @@ releases: [{
     checksum: [
         {
             title: SHA256 x86_64,
-            value: 3937206b2b6e0541a298aa3d0bae66745e48f5b2c91d4ff5cde239b09254106b
+            value: fa05ea314fb840ee49fd199ba9523cb4456ca1d84f5fc6a0262f378af3012f15
         },
         {
             title: SHA256 arm64,
-            value: b187202d530cef5579d438d7bef868cb92ab4300292ab2e01d7901e4af0a05a2
+            value: a067800092fd834b451839f3e9bd9ae9648b8184de63c28008b01d86b9ceecd8
         }
     ]
 }]

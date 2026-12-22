@@ -12,11 +12,11 @@ releases: [{
     downloads: [
         {
             cta: Intel,
-            url: "https://repo.ivpn.net/macos/bin/IVPN-3.16.1.dmg"
+            url: "https://repo.ivpn.net/macos/bin/IVPN-3.17.1.dmg"
         },
         {
             cta: Apple Silicon,
-            url: https://repo.ivpn.net/macos/bin/IVPN-3.16.1-arm64.dmg
+            url: https://repo.ivpn.net/macos/bin/IVPN-3.17.1-arm64.dmg
         }
     ],
     github: https://github.com/ivpn/desktop-app,
@@ -24,11 +24,11 @@ releases: [{
     checksum: [
         {
             title: SHA256 Intel,
-            value: f392087d0835592d5d9e62bdda68e905cc3f99b473f1fcc2b7abb4f286789dd7
+            value: 379d79dcee1c158d60b08924f840be780b5f8d98cb33fc9c2db5e2911a14e7ab
         },
         {
             title: SHA256 Apple Silicon,
-            value: 27a1c4c13e2db82e8b9eec29fd0a4b88daefcd08023add16431ab6c4956e2938
+            value: 123e181e97c5fd661c2f24afbdbf74ec4a606146de0530211d11f40fba3a9e50
         }
     ]
 }]

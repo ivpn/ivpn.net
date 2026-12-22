@@ -237,35 +237,35 @@ IVPN client can be installed on [Fedora Silverblue](/knowledgebase/linux/fedora-
 
 ### .DEB
 
-[Base package](https://repo.ivpn.net/stable/pool/ivpn_3.15.15_amd64.deb)  
-SHA256: 5f6bfe9ecaef20667abd3621293e9cda124277cc6b6797a101819f87509fa55e  
+[Base package](https://repo.ivpn.net/stable/pool/ivpn_3.17.1_amd64.deb)  
+SHA256: 626bd09f15356a9aa1f38ff891e7211bc7ebdd9ed0cebbf82fef55bf50b90502  
 
-[UI package](https://repo.ivpn.net/stable/pool/ivpn-ui_3.15.15_amd64.deb)  
-SHA256: a70303ddb5bd0365862b6b49a7b82c7e90388ea01fd10cd19d08a017e3729045  
+[UI package](https://repo.ivpn.net/stable/pool/ivpn-ui_3.17.1_amd64.deb)  
+SHA256: 9caa192847f666ea6f15ce0e208852b011a735bde826e17d19215cb65cb8be3b  
 
 ### .DEB arm64
 
-[Base package](https://repo.ivpn.net/stable/pool/ivpn_3.15.15_arm64.deb)  
-SHA256: 78242de3c3ef4128eb107bc5c10254f0df97bbc3e04d43cc1b62c5c05409bb7d  
+[Base package](https://repo.ivpn.net/stable/pool/ivpn_3.17.1_arm64.deb)  
+SHA256: b5573024e5798dd4c137da927e97fbe644fe4e12d7f5a2bcb59a73a3f0747812  
 
-[UI package](https://repo.ivpn.net/stable/pool/ivpn-ui_3.15.15_arm64.deb)  
-SHA256: 3d88dd0d87860828c21c41a55f49ea05f638609ee3772179ca32d9de171bc04d  
+[UI package](https://repo.ivpn.net/stable/pool/ivpn-ui_3.17.1_arm64.deb)  
+SHA256: ccf4b6014d2322837ac3fea1800b7f54c98ab6d9fc6042f3f8268f831b6a0d09  
 
 ### .RPM
 
-[Base package](https://repo.ivpn.net/stable/pool/ivpn-3.15.15-1.x86_64.rpm)  
-SHA256: 4a325bb51955b2834c4c6d095b9aa00b5a3093d17e0aba4b4698245bab47e260 
+[Base package](https://repo.ivpn.net/stable/pool/ivpn-3.17.1-1.x86_64.rpm)  
+SHA256: 65f2e6bb349683661614d8a5d67d9b92a5411ff924fe407df462f552c722216b 
 
-[UI package](https://repo.ivpn.net/stable/pool/ivpn-ui-3.15.15-1.x86_64.rpm)  
-SHA256: 6da7dfdb94f33fd5e93b5a24a9fc13bf22fdc4674ec1124d94e2b986bc52949f 
+[UI package](https://repo.ivpn.net/stable/pool/ivpn-ui-3.17.1-1.x86_64.rpm)  
+SHA256: 7b2d1d7ab0c9b04d3ce55298bc8ea3e7e4dae5aac01d60f58bd79d0c99b296eb 
 
 ### .RPM arm64
 
-[Base package](https://repo.ivpn.net/stable/pool/ivpn-3.15.15-1.aarch64.rpm)  
-SHA256: c7813f82b1cfd6dc27dad545584fafce20293dd4f6a4c01c11603cdd4ca3a043  
+[Base package](https://repo.ivpn.net/stable/pool/ivpn-3.17.1-1.aarch64.rpm)  
+SHA256: e14ac53d26c9801ec890d0149308660f5d18894ab3c66e67b3b755d6ce7446f4  
 
-[UI package](https://repo.ivpn.net/stable/pool/ivpn-ui-3.15.15-1.aarch64.rpm)  
-SHA256: 0e19d29d804a0d469a9f091a9fb10e0e2a3afe9ce34ab525467364a11408ba83  
+[UI package](https://repo.ivpn.net/stable/pool/ivpn-ui-3.17.1-1.aarch64.rpm)  
+SHA256: 39cce5fa61f957d4291062176a3d5aa5737c0f8edccbf75b49d05bcc06488d78  
 
 ## Install from Source Code {#source}
 
